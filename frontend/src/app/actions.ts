@@ -41,7 +41,7 @@ export async function createTransactionAction(
 
     // Revalida o cache da página para o Server Component buscar os novos dados automaticamente.
     // (Atenção: o caminho aqui é a rota da página do Next.js — "/" para a Home.)
-    revalidatePath("/transactions");
+    revalidatePath("/");
     return {};
 }
 
